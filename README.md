@@ -1,10 +1,11 @@
-# DSC 5040 – Data Analytics Project: Predicting Prescription Abandonment
+# ITEC 5040 – Data Analytics Project: Predicting Prescription Abandonment
 
 **Author:** Shruti Malik, MBBS, MHSA
+**Instructor:** Dr. C
 
 ## Overview
 
-This repository contains the course project for DSC 5040, focused on predicting **prescription abandonment** using machine learning classification techniques. The project is inspired by real-world observations as a pharmacy technician at CVS, where unclaimed prescriptions — returned to stock (RTS) — represent both a lost revenue opportunity and a critical gap in patient care.
+This repository contains the course project for ITEC 5040, focused on predicting **prescription abandonment** using machine learning classification techniques. The project is inspired by real-world observations as a pharmacy technician at CVS, where unclaimed prescriptions — returned to stock (RTS) — represent both a lost revenue opportunity and a critical gap in patient care.
 
 ## Business Question
 
