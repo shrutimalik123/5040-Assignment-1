@@ -29,7 +29,8 @@ This repository contains the course project for ITEC 5040, focused on predicting
 ```
 5040-Assignment-1/
 │
-├── Week1_Project_Proposal.docx   # Week 1 – Individual Project Topic Proposal
+├── Week1_Project_Proposal.docx   # Week 1 – Individual Project Topic Proposal (Word)
+├── Week1_Project_Proposal.pdf    # Week 1 – Individual Project Topic Proposal (PDF)
 └── README.md
 ```
 
